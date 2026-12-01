@@ -15,13 +15,12 @@ cp -avf "/ctx/system_files"/. /
 CUSTOM_PACKAGES=(
     niri
     noctalia
-    # mako
-    # swaybg
-    # swayidle
+    luciole-git
 )
 
 COPR_REPOS=(
     yalter/niri
+    lemmy/favorites
 )
 
 for repo in "${COPR_REPOS[@]}"; do
